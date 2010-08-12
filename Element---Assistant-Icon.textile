@@ -1,0 +1,13 @@
+Handles visibility based on the units raid officer status. 
+
+h2. Notes
+
+The default texture will automatically be set if no other is defined.
+
+h2. Supported callbacks/hooks
+
+* @Assistant.Update(self, event)@
+
+h2. Example
+
+TODO

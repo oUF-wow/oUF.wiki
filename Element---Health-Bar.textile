@@ -29,6 +29,12 @@ h4. Options
 
 * @multiplier@: Multiply the R, G and B values with the value of @self.Health.bg.multiplier@. Used mainly to tint the color. Defaults to 1 if not present.
 
+h2. Supported callbacks/hooks
+
+* :PreUpdate(unit)
+* :Update(event, unit)
+* :PostUpdate(unit, min, max)
+
 h2. Example
 
 <script src="http://gist.github.com/332098.js"></script>

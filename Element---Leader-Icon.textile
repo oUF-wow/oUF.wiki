@@ -2,7 +2,7 @@ Handles visibility based on the units leader status.
 
 h2. Notes
 
-@Interface\GroupFrame\UI-Group-LeaderIcon@ will be used as an texture if none is present at initialization.
+The default texture will automatically be set if no other is defined.
 
 h2. Supported callbacks/hooks
 

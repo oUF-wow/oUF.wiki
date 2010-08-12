@@ -8,22 +8,26 @@ h3. Update
 
 The following list is ordered by priority.
 
-<!-- I don't really like how this is formulated. -->
-* @colorTapping@: Apply the color defined by @self.colors.tapped@ if the unit is tapped by another player.
-* @colorDisconnected@: Apply the color defined by @self.colors.disconnected@ if the unit is disconnected.
-* @colorHappiness@: Apply the color defined by @self.colors.happiness[happinessLevel]@ if the unit equals pet. @happinessLevel@ is defined by what GetPetHappiness() returns.
-* @colorClass@: Apply the color defined by @self.colors.class[class]@ if the unit is a player.
-* @colorClassNPC@: Apply the color defined by @self.colors.class[class]@ if the unit is a NPC.
-* @colorClassPet@: Apply the color defined by @self.colors.class[class]@ if the unit is player controlled, but not a player.
-* @colorReaction@: TODO
-* @colorSmooth@: TODO
-* @colorHealth@: Apply the color defined by @self.colors.health@.
+<!-- Still not happy with this. :( -->
+* @colorTapping@: Use @self.colors.tapped@ if the unit isn't tapped by the player.
+* @colorDisconnected@: Use @self.colors.disconnected@ if the unit is offline.
+* @colorHappiness@: Use @self.colors.happiness[happinessLevel]@ if the unit is a pet with happiness. @happinessLevel@ is defined by GetPetHappiness().
+* @colorClass@: Use @self.colors.class[class]@ if the unit is a player. @class@ is defined by UnitClass()'s second return.
+* @colorClassNPC@: Use @self.colors.class[class]@ if the unit is a NPC.
+* @colorClassPet@: Use @self.colors.class[class]@ if the unit is player controlled, but not a player.
+* @colorReaction@: Use @self.colors.reaction[reaction]@ to color the bar based on the players current reaction to the unit. @reaction@ is defined by UnitReaction().
+* @colorSmooth@: Use @self.colors.smooth@ to color the bar with a smooth gradient based on the units health percentage.
+* @colorHealth@: Use @self.colors.health@. No extra condition, and mainly used to reset the bars color back to default if none of the above flags are used.
 
 h2. Optional sub-elements
 
 h3. bg
 
-TODO
+Apply the same colors to @self.Health.bg@ as the health status bar. The health element expects this to be an texture, but any object with @:SetVertexColor()@ will work.
+
+h4. Options
+
+* @multiplier@: Multiply the R, G and B values with the value of @self.Health.bg.multiplier@. Used mainly to tint the color. Defaults to 1 if not present.
 
 h2. Example
 

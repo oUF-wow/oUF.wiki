@@ -20,14 +20,14 @@ h2. API Documentation and Reference
 ## "General usage":http://wiki.github.com/haste/oUF/element-general-usage
 ## "Assistant":http://wiki.github.com/haste/oUF/element-assistant-icon
 ## Auras
-## "Element / Casting bar":http://wiki.github.com/haste/oUF/element-casting-bar
+## "Casting bar":http://wiki.github.com/haste/oUF/element-casting-bar
 ## "Combat icon":http://wiki.github.com/haste/oUF/element-combat-icon
 ## "Combo points":http://wiki.github.com/haste/oUF/element-combo-points
 ## "Pet happiness":http://wiki.github.com/haste/oUF/element-pet-happiness-icon
 ## "Health bar":http://wiki.github.com/haste/oUF/element-health-bar
 ## "Leader icon":http://wiki.github.com/haste/oUF/element-leader-icon
 ## "LFD roles":http://wiki.github.com/haste/oUF/element-lfd-roles-icon
-## "Masterlooter":http://wiki.github.com/haste/oUF/element-master-looter-icon
+## "Master Looter":http://wiki.github.com/haste/oUF/element-master-looter-icon
 ## Portraits
 ## "Power bar":http://wiki.github.com/haste/oUF/element-power-bar
 ## "PvP icon":http://wiki.github.com/haste/oUF/element-pvp-icon

@@ -1,0 +1,13 @@
+Handles visibility based on the units leader status. 
+
+h2. Notes
+
+@Interface\GroupFrame\UI-Group-LeaderIcon@ will be used as an texture if none is present at initialization.
+
+h2. Supported callbacks/hooks
+
+* @Leader.Update(self, event, unit)@
+
+h2. Example
+
+<script src="http://gist.github.com/382005.js?file=leader+example.lua"></script>

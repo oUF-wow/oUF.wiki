@@ -17,23 +17,23 @@ h2. API Documentation and Reference
 #### Syntax
 #### Usage
 # Elements
-## General usage
-## Assistant
+## "General usage":http://wiki.github.com/haste/oUF/element-general-usage
+## "Assistant":http://wiki.github.com/haste/oUF/element-assistant-icon
 ## Auras
 ## Casting bar
-## Combat icon
-## Combo points
-## Pet happiness
-## Health bar
-## Leader icon
-## LFD roles
-## Masterlooter
+## "Combat icon":http://wiki.github.com/haste/oUF/element-combat-icon
+## "Combo points":http://wiki.github.com/haste/oUF/element-combo-points
+## "Pet happiness":http://wiki.github.com/haste/oUF/element-pet-happiness-icon
+## "Health bar":http://wiki.github.com/haste/oUF/element-health-bar
+## "Leader icon":http://wiki.github.com/haste/oUF/element-leader-icon
+## "LFD roles":http://wiki.github.com/haste/oUF/element-lfd-roles-icon
+## "Masterlooter":http://wiki.github.com/haste/oUF/element-master-looter-icon
 ## Portraits
 ## Power bar
-## PvP icon
+## "PvP icon":http://wiki.github.com/haste/oUF/element-pvp-icon
 ## Range fader
-## Resting icon
+## "Resting icon":http://wiki.github.com/haste/oUF/element-resting-icon
 ## Raid icons
 ## Runes bar
-## Threat icon
-## Vehicle swapper
+## "Threat icon":http://wiki.github.com/haste/oUF/element-threat-icon
+## "Vehicle swapper":http://wiki.github.com/haste/oUF/element-vehicle-switch

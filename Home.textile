@@ -20,7 +20,7 @@ h2. API Documentation and Reference
 ## "General usage":http://wiki.github.com/haste/oUF/element-general-usage
 ## "Assistant":http://wiki.github.com/haste/oUF/element-assistant-icon
 ## Auras
-## Casting bar
+## "Element / Casting bar":http://wiki.github.com/haste/oUF/element-casting-bar
 ## "Combat icon":http://wiki.github.com/haste/oUF/element-combat-icon
 ## "Combo points":http://wiki.github.com/haste/oUF/element-combo-points
 ## "Pet happiness":http://wiki.github.com/haste/oUF/element-pet-happiness-icon

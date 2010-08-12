@@ -10,6 +10,11 @@ h2. Supported callbacks/hooks
 * @PostCastStart(self, event, unit, name, rank, text, castid)@
 * @PostChannelStart(self, event, unit, name, rank, text)@
 
+* @CustomTimeText@
+
+<script src="http://gist.github.com/423420.js"></script>
+
+
 h2. Example
 
 <script src="http://gist.github.com/419365.js"></script>

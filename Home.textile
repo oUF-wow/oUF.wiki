@@ -33,7 +33,7 @@ h2. API Documentation and Reference
 ## "PvP icon":http://wiki.github.com/haste/oUF/element-pvp-icon
 ## Range fader
 ## "Resting icon":http://wiki.github.com/haste/oUF/element-resting-icon
-## Raid icons
+## "Raid icons":http://wiki.github.com/haste/oUF/element-raid-icon
 ## Runes bar
 ## "Threat icon":http://wiki.github.com/haste/oUF/element-threat-icon
 ## "Vehicle swapper":http://wiki.github.com/haste/oUF/element-vehicle-switch

@@ -24,4 +24,4 @@ TODO
 
 h2. Example
 
-<script src="http://gist.github.com/332098.js"></script>
+<script src="http://gist.github.com/332098.js?health+exmaple.lua"></script>

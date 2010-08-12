@@ -31,9 +31,9 @@ h4. Options
 
 h2. Supported callbacks/hooks
 
-* :PreUpdate(unit)
-* :Update(event, unit)
-* :PostUpdate(unit, min, max)
+* @Health.PreUpdate(Health, unit)@
+* @Health.Update(self, event, unit)@
+* @Health.PostUpdate(Health, unit, min, max)@
 
 h2. Example
 

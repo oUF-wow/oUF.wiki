@@ -1,0 +1,14 @@
+Handles updating and visibility of the player's pet happiness. By default the updating is limited to hunters.
+
+h2. Notes
+
+The default texture will automatically be set if no other is defined.
+
+h2. Supported callbacks/hooks
+
+* @Happiness.Update(self, event, unit)@
+* @Happiness.PostUpdate(Happiness, unit, happinessLevel)@
+
+h2. Example
+
+TODO

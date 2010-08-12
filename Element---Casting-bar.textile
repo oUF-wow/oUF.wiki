@@ -6,8 +6,9 @@ The default textures will automatically be set if no other is defined.
 
 h2. Supported callbacks/hooks
 
-PostCastStart(self, event, unit, name, rank, text, castid)
-PostChannelStart(self, event, unit, name, rank, text)
+
+* @PostCastStart(self, event, unit, name, rank, text, castid)@
+* @PostChannelStart(self, event, unit, name, rank, text)@
 
 h2. Example
 

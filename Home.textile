@@ -1,1 +1,39 @@
-Welcome to the oUF wiki!
+h1. oUF 1.4
+
+oUF is a custom unit frame framework built upon the World of Warcraft API. Its goal is to release developers from the pain of updating the frame, and let them so to say freely focus on the interface itself.
+
+h2. Versioning
+
+Currently the __a__.__b__.__c__ scheme is used for versioning. Out of these three values only __b__ and __c__ are important. __b__ is used to represent the current API compatibility. While __c__ is used to represent current maintenance release on that API branch. The basic idea is that API breakage isn't allowed without increasing the API compatibility number to reflect this. A example would be that a layout released for oUF 1.3.1 should work when oUF has been updated to 1.3.28. In other words, breaking changes made without a API bump is considered a bug in oUF.
+
+h2. API Documentation and Reference
+
+# Core
+## Layouts / Styles
+## Objects
+### Events
+### Element handling
+### Tags
+#### Syntax
+#### Usage
+# Elements
+## General usage
+## Assistant
+## Auras
+## Casting bar
+## Combat icon
+## Combo points
+## Pet happiness
+## Health bar
+## Leader icon
+## LFD roles
+## Masterlooter
+## Portraits
+## Power bar
+## PvP icon
+## Range fader
+## Resting icon
+## Raid icons
+## Runes bar
+## Threat icon
+## Vehicle swapper

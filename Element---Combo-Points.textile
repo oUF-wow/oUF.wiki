@@ -1,0 +1,13 @@
+Handles updating of player/vehicle combo points.
+
+h2. Notes
+
+This element expects an array containing five @UI Objects@.
+
+h2. Supported callbacks/hooks
+
+* @CPoints.Update(self, event)@
+
+h2. Example
+
+TODO

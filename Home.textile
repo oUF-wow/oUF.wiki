@@ -29,7 +29,7 @@ h2. API Documentation and Reference
 ## "LFD roles":http://wiki.github.com/haste/oUF/element-lfd-roles-icon
 ## "Masterlooter":http://wiki.github.com/haste/oUF/element-master-looter-icon
 ## Portraits
-## Power bar
+## "Power bar":http://wiki.github.com/haste/oUF/element-power-bar
 ## "PvP icon":http://wiki.github.com/haste/oUF/element-pvp-icon
 ## Range fader
 ## "Resting icon":http://wiki.github.com/haste/oUF/element-resting-icon

@@ -1,0 +1,27 @@
+h2. Options
+
+h3. Initialization only
+
+* @frequentUpdates@: Poll health updates instead of waiting for the event. This gives more rapid updates, but the values are estimated between the events.
+
+h3. Update
+
+The following list is ordered by priority.
+
+* @colorTapping@: Apply the color defined by @self.colors.tapped@ if the unit is tapped by another player.
+* @colorDisconnected@: TODO
+* @colorHappiness@: TODO
+* @colorClass@: TODO
+* @colorReaction@: TODO
+* @colorSmooth@: TODO
+* @colorHealth@: TODO
+
+h2. Optional sub-elements
+
+h3. bg
+
+TODO
+
+h2. Example
+
+<script src="http://gist.github.com/332005.js?file=health+exmaple.lua"></script>

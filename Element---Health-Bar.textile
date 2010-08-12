@@ -8,13 +8,16 @@ h3. Update
 
 The following list is ordered by priority.
 
+<!-- I don't really like how this is formulated. -->
 * @colorTapping@: Apply the color defined by @self.colors.tapped@ if the unit is tapped by another player.
-* @colorDisconnected@: TODO
-* @colorHappiness@: TODO
-* @colorClass@: TODO
+* @colorDisconnected@: Apply the color defined by @self.colors.disconnected@ if the unit is disconnected.
+* @colorHappiness@: Apply the color defined by @self.colors.happiness[happinessLevel]@ if the unit equals pet. @happinessLevel@ is defined by what GetPetHappiness() returns.
+* @colorClass@: Apply the color defined by @self.colors.class[class]@ if the unit is a player.
+* @colorClassNPC@: Apply the color defined by @self.colors.class[class]@ if the unit is a NPC.
+* @colorClassPet@: Apply the color defined by @self.colors.class[class]@ if the unit is player controlled, but not a player.
 * @colorReaction@: TODO
 * @colorSmooth@: TODO
-* @colorHealth@: TODO
+* @colorHealth@: Apply the color defined by @self.colors.health@.
 
 h2. Optional sub-elements
 

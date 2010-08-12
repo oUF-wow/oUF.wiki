@@ -1,0 +1,13 @@
+Handles visibility based on the players resting status. 
+
+h2. Notes
+
+The default texture will automatically be set if no other is defined.
+
+h2. Supported callbacks/hooks
+
+* @Resting.Update(self, event)@
+
+h2. Example
+
+TODO

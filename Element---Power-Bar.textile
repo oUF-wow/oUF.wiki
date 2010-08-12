@@ -38,4 +38,4 @@ h2. Supported callbacks/hooks
 
 h2. Example
 
-<script src="http://gist.github.com/395452.js"></script>
+<script src="http://gist.github.com/413186.js"></script>

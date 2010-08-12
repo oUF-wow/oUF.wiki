@@ -1,0 +1,9 @@
+Handles updating and swapping when units enter/exit a vehicle.
+
+h2. Options
+
+* @self.disallowVehicleSwap@: This element will not enable for the frame in question if this value is set to true.
+
+h2. Example
+
+TODO

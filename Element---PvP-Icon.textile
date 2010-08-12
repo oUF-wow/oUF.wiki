@@ -1,0 +1,13 @@
+Handles updating and visibility of the units PvP flagging.
+
+h2. Notes
+
+This element updates by changing texture based on PvP flag.
+
+h2. Supported callbacks/hooks
+
+* @PvP.Update(self, event, unit)@
+
+h2. Example
+
+TODO

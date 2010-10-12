@@ -1,0 +1,15 @@
+Handle updating and visibility of the Heal Prediciton status bars.
+
+h2. Notes
+
+The default texture will automatically be set if no other is defined.
+
+h2. Supported callbacks/hooks
+
+* @HealPrediction.PreUpdate(HealPrediction, unit)@
+* @HealPrediction.Override(self, event, unit)@
+* @HealPrediction.PostUpdate(HealPrediction, unit)@
+
+h2. Example
+
+<script src="http://gist.github.com/621963.js"></script>

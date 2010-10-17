@@ -10,4 +10,12 @@ h2. Supported callbacks/hooks
 
 h2. Example
 
-<script src="http://gist.github.com/394899.js"></script>
+```lua
+	-- Position and size
+	local MasterLooter = self:CreateTexture(nil, 'OVERLAY')
+	MasterLooter:SetSize(16, 16)
+	MasterLooter:SetPoint('TOPRIGHT', self)
+
+	-- Register it with oUF
+	self.MasterLooter = MasterLooter
+```

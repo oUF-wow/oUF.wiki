@@ -10,4 +10,12 @@ h2. Supported callbacks/hooks
 
 h2. Example
 
-<script src="http://gist.github.com/394895.js"></script>
+```lua
+	-- Position and size
+	local PvP = self:CreateTexture(nil, 'OVERLAY')
+	PvP:SetSize(16, 16)
+	PvP:SetPoint('TOPRIGHT', self)
+
+	-- Register it with oUF
+	self.PvP = PvP
+```

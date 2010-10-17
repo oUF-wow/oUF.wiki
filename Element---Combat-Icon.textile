@@ -10,4 +10,12 @@ h2. Supported callbacks/hooks
 
 h2. Example
 
-<script src="http://gist.github.com/392743.js"></script>
+```lua
+	-- Position and size
+	local Combat = self:CreateTexture(nil, "OVERLAY")
+	Combat:SetSize(16, 16)
+	Combat:SetPoint('TOP', self)
+
+	-- Register it with oUF
+	self.Combat = Combat
+```

@@ -10,4 +10,12 @@ h2. Supported callbacks/hooks
 
 h2. Example
 
-<script src="http://gist.github.com/392605.js"></script>
+```lua
+	-- Position and size
+	local Assistant = self:CreateTexture(nil, "OVERLAY")
+	Assistant:SetSize(16, 16)
+	Assistant:SetPoint('TOP', self)
+
+	-- Register it with oUF
+	self.Assistant = Assistant
+```

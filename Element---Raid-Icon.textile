@@ -10,4 +10,12 @@ h2. Supported callbacks/hooks
 
 h2. Example
 
-<script src="http://gist.github.com/395151.js"></script>
+```lua
+	-- Position and size
+	local RaidIcon = self:CreateTexture(nil, 'OVERLAY')
+	RaidIcon:SetSize(16, 16)
+	RaidIcon:SetPoint('TOPRIGHT', self)
+
+	-- Register it with oUF
+	self.RaidIcon = RaidIcon
+```

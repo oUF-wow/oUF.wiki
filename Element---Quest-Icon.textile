@@ -10,4 +10,12 @@ h2. Supported callbacks/hooks
 
 h2. Example
 
-<script src="http://gist.github.com/621922.js"></script>
+```lua
+	-- Position and size
+	local qicon = self:CreateTexture(nil, 'OVERLAY')
+	qicon:SetPoint('TOPLEFT', self)
+	qicon:SetSize(16, 16)
+
+	-- Register it with oUF
+	self.QuestIcon = qicon
+```

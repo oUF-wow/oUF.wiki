@@ -1,4 +1,4 @@
-h1. oUF 1.4
+h1. oUF 1.5
 
 oUF is a custom unit frame framework built upon the World of Warcraft API. Its goal is to release developers from the pain of updating the frame, and let them so to say freely focus on the interface itself.
 
@@ -37,6 +37,7 @@ h2. API Documentation and Reference
 ## "PvP icon":http://wiki.github.com/haste/oUF/element---pvp-icon
 ## "Quest icon":http://wiki.github.com/haste/oUF/element---quest-icon
 ## Range fader
+## Ready check icon
 ## "Resting icon":http://wiki.github.com/haste/oUF/element---resting-icon
 ## "Raid icons":http://wiki.github.com/haste/oUF/element---raid-icon
 ## Runes bar

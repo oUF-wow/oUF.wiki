@@ -6,7 +6,7 @@ The default texture will automatically be set if no other is defined.
 
 h2. Supported callbacks/hooks
 
-* @QuestIcon.Override(self, event)@
+* @QuestIcon.Override(self, event, unit)@
 
 h2. Example
 

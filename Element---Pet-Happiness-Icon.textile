@@ -6,7 +6,7 @@ The default texture will automatically be set if no other is defined.
 
 h2. Supported callbacks/hooks
 
-* @Happiness.Update(self, event, unit)@
+* @Happiness.Override(self, event, unit, powerType)@
 * @Happiness.PostUpdate(Happiness, unit, happinessLevel)@
 
 h2. Example

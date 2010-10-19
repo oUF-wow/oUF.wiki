@@ -6,7 +6,7 @@ The default texture will automatically be set if no other is defined.
 
 h2. Supported callbacks/hooks
 
-* @MasterLooter.Update(self, event, unit)@
+* @MasterLooter.Override(self, event)@
 
 h2. Example
 

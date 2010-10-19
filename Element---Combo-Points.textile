@@ -6,7 +6,7 @@ This element expects an array containing five @UI Objects@.
 
 h2. Supported callbacks/hooks
 
-* @CPoints.Update(self, event)@
+* @CPoints.Override(self, event, unit)@
 
 h2. Example
 

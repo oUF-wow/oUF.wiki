@@ -6,8 +6,8 @@ The default texture will automatically be set if no other is defined.
 
 h2. Supported callbacks/hooks
 
-* @Threat.PostUpdate(Threat, unit)@
-* @Threat.Update(self, event, unit)@
+* @Threat.PreUpdate(Threat, unit)@
+* @Threat.Override(self, event, unit)@
 * @Threat.PostUpdate(Threat, unit, threatStatus)@
 
 h2. Example

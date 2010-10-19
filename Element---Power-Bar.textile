@@ -33,7 +33,7 @@ h4. Options
 h2. Supported callbacks/hooks
 
 * @Power.PreUpdate(Power, unit)@
-* @Power.Update(self, event, unit)@
+* @Power.Override(self, event, unit)@
 * @Power.PostUpdate(Power, unit, min, max)@
 
 h2. Example

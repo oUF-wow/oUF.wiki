@@ -32,7 +32,7 @@ h4. Options
 h2. Supported callbacks/hooks
 
 * @Health.PreUpdate(Health, unit)@
-* @Health.Update(self, event, unit)@
+* @Health.Override(self, event, unit, powerType)@
 * @Health.PostUpdate(Health, unit, min, max)@
 
 h2. Example

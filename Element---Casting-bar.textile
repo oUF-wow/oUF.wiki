@@ -7,10 +7,20 @@ The default textures will automatically be set if no other is defined.
 h2. Supported callbacks/hooks
 
 
-* @PostCastStart(self, event, unit, name, rank, text, castid)@
-* @PostChannelStart(self, event, unit, name, rank, text)@
+* @Castbar.PostCastDelayed(Castbar, unit, spellname, spellrank, castid)@
+* @Castbar.PostCastFailed(Castbar, unit, spellname, spellrank, castid)@
+* @Castbar.PostCastInterruptable(Castbar, unit)@
+* @Castbar.PostCastInterrupted(Castbar, unit, spellname, spellrank, castid)@
+* @Castbar.PostCastNotInterruptable(Castbar, unit)@
+* @Castbar.PostCastStart(Castbar, unit, spellname, spellrank, casid)@
+* @Castbar.PostCastStop(Castbar, unit, spellname, spellrank, castid)@
+* @Castbar.PostChannelStart(Castbar, unit, spellname, spellrank)@
+* @Castbar.PostChannelStop(Castbar, unit, spellname, spellrank)@
+* @Castbar.PostChannelUpdate(Castbar, unit, spellname, spellrank)@
+* @Castbar.onUpdate(Castbar, elapsed)@
 
-* @CustomTimeText@
+* @Castbar.CustomDelayText(Castbar, duration)@
+* @Castbar.CustomTimeText(Castbar, duration)@
 
 ```lua
 	Castbar.CustomTimeText = function(self, duration)

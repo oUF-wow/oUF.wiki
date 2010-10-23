@@ -19,28 +19,28 @@ h2. API Documentation and Reference
 # Elements
 ## "General usage":http://wiki.github.com/haste/oUF/element---general-usage
 ## "Assistant":http://wiki.github.com/haste/oUF/element---assistant-icon
-## Auras
+## "Auras":http://wiki.github.com/haste/oUF/element---auras
 ## "Casting bar":http://wiki.github.com/haste/oUF/element---casting-bar
 ## "Combat icon":http://wiki.github.com/haste/oUF/element---combat-icon
 ## "Combo points":http://wiki.github.com/haste/oUF/element---combo-points
-## Eclipse bar
+## "Eclipse bar":http://wiki.github.com/haste/oUF/element---eclipse-bar
 ## "Pet happiness":http://wiki.github.com/haste/oUF/element---pet-happiness-icon
 ## "Heal Prediction":http://wiki.github.com/haste/oUF/element---heal-prediction-bar
 ## "Health bar":http://wiki.github.com/haste/oUF/element---health-bar
-## Holy Power
+## "Holy Power":http://wiki.github.com/haste/oUF/element---holy-power
 ## "Leader icon":http://wiki.github.com/haste/oUF/element---leader-icon
 ## "LFD roles":http://wiki.github.com/haste/oUF/element---lfd-role-icon
 ## "Master Looter":http://wiki.github.com/haste/oUF/element---master-looter-icon
 ## "Phase icon":http://wiki.github.com/haste/oUF/element---phase-icon
-## Portraits
+## "Portraits":http://wiki.github.com/haste/oUF/element---portraits
 ## "Power bar":http://wiki.github.com/haste/oUF/element---power-bar
 ## "PvP icon":http://wiki.github.com/haste/oUF/element---pvp-icon
 ## "Quest icon":http://wiki.github.com/haste/oUF/element---quest-icon
-## Range fader
-## Ready check icon
+## "Range fader":http://wiki.github.com/haste/oUF/element---range-fader
+## "Ready check icon":http://wiki.github.com/haste/oUF/element---ready-check-icon
 ## "Resting icon":http://wiki.github.com/haste/oUF/element---resting-icon
 ## "Raid icons":http://wiki.github.com/haste/oUF/element---raid-icon
-## Runes bar
-## Soul Shards
+## "Runes bar":http://wiki.github.com/haste/oUF/element---runes-bar
+## "Soul Shards":http://wiki.github.com/haste/oUF/element---soul-shards
 ## "Threat icon":http://wiki.github.com/haste/oUF/element---threat-icon
 ## "Vehicle swapper":http://wiki.github.com/haste/oUF/element---vehicle-switch

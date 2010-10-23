@@ -1,0 +1,14 @@
+h2. Options
+
+* @Range.insideAlpha@
+* @Range.outsideAlpha@
+
+h2. Example
+
+```lua
+local range = {
+	insideAlpha = 1,
+	outsideAlpha = 1/2,
+}
+self.Range = range
+```

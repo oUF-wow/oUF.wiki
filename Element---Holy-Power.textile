@@ -1,0 +1,13 @@
+Handle updating and visibility of the Holy Power indicator.
+
+h2. Supported callbacks/hooks
+
+* @HolyPower.PreUpdate(HolyPower, unit)@
+* @HolyPower.Override(self, event, unit, powerType)@
+* @HolyPower.PostUpdate(HolyPower, unit)@
+
+h2. Example
+
+```lua
+-- TBD
+```

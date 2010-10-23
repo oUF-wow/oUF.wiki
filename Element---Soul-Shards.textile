@@ -1,0 +1,13 @@
+Handle updating and visibility of the Soul Shards indicator.
+
+h2. Supported callbacks/hooks
+
+* @SoulShards.PreUpdate(SoulShards, unit)@
+* @SoulShards.Override(self, event, unit, powerType)@
+* @SoulShards.PostUpdate(SoulShards, unit)@
+
+h2. Example
+
+```lua
+-- TBD
+```

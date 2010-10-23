@@ -1,0 +1,17 @@
+Handle updating and visibility of the Runes indicator.
+
+h2. Optional sub-elements
+
+h3. bg
+
+Apply the same colors to @self.Runes[i].bg@ as the rune status bar. The Runes element expects this to be an texture, but any object with @:SetVertexColor()@ will work.
+
+h4. Options
+
+* @multiplier@: Multiply the R, G and B values with the value of @self.Runes[i].bg.multiplier@. Used mainly to tint the color. Defaults to 1 if not present.
+
+h2. Example
+
+```lua
+-- TBD
+```

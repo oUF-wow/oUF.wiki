@@ -12,7 +12,7 @@ TODO
 
 h2. Hooks
 
-h3. .Update(self, event [, unit])
+h3. .Override(self, event [, unit])
 
 TODO
 

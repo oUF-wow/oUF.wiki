@@ -1,3 +1,3 @@
 The following is a simple boilerplate for oUF layouts.
 
-<script src="http://gist.github.com/395699.js"></script>
+<script src="https://gist.github.com/395699.js"></script>

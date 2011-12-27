@@ -24,7 +24,6 @@ h2. API Documentation and Reference
 ## "Combat icon":http://wiki.github.com/haste/oUF/element---combat-icon
 ## "Combo points":http://wiki.github.com/haste/oUF/element---combo-points
 ## "Eclipse bar":http://wiki.github.com/haste/oUF/element---eclipse-bar
-## "Pet happiness":http://wiki.github.com/haste/oUF/element---pet-happiness-icon
 ## "Heal Prediction":http://wiki.github.com/haste/oUF/element---heal-prediction-bar
 ## "Health bar":http://wiki.github.com/haste/oUF/element---health-bar
 ## "Holy Power":http://wiki.github.com/haste/oUF/element---holy-power

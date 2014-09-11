@@ -1,4 +1,4 @@
-h1. oUF 1.5
+h1. oUF 1.6
 
 oUF is a custom unit frame framework built upon the World of Warcraft API. Its goal is to release developers from the pain of updating the frame, and let them so to say freely focus on the interface itself.
 
@@ -18,28 +18,31 @@ h2. API Documentation and Reference
 #### Usage
 # Elements
 ## "General usage":http://wiki.github.com/haste/oUF/element---general-usage
+## Alt Power Bar
 ## "Assistant":http://wiki.github.com/haste/oUF/element---assistant-icon
 ## "Auras":http://wiki.github.com/haste/oUF/element---auras
-## "Casting bar":http://wiki.github.com/haste/oUF/element---casting-bar
-## "Combat icon":http://wiki.github.com/haste/oUF/element---combat-icon
-## "Combo points":http://wiki.github.com/haste/oUF/element---combo-points
-## "Eclipse bar":http://wiki.github.com/haste/oUF/element---eclipse-bar
+## "Casting Bar":http://wiki.github.com/haste/oUF/element---casting-bar
+## "Class Icons":https://github.com/haste/oUF/wiki/Element---Class-Icons
+## "Combat Icon":http://wiki.github.com/haste/oUF/element---combat-icon
+## "Combo Points":http://wiki.github.com/haste/oUF/element---combo-points
+## Druid Mana
+## "Eclipse Bar":http://wiki.github.com/haste/oUF/element---eclipse-bar
 ## "Heal Prediction":http://wiki.github.com/haste/oUF/element---heal-prediction-bar
-## "Health bar":http://wiki.github.com/haste/oUF/element---health-bar
-## "Holy Power":http://wiki.github.com/haste/oUF/element---holy-power
-## "Leader icon":http://wiki.github.com/haste/oUF/element---leader-icon
-## "LFD roles":http://wiki.github.com/haste/oUF/element---lfd-role-icon
+## "Health Bar":http://wiki.github.com/haste/oUF/element---health-bar
+## "Leader Icon":http://wiki.github.com/haste/oUF/element---leader-icon
+## "LFD Roles":http://wiki.github.com/haste/oUF/element---lfd-role-icon
 ## "Master Looter":http://wiki.github.com/haste/oUF/element---master-looter-icon
-## "Phase icon":http://wiki.github.com/haste/oUF/element---phase-icon
+## "Phase Icon":http://wiki.github.com/haste/oUF/element---phase-icon
 ## "Portraits":http://wiki.github.com/haste/oUF/element---portraits
-## "Power bar":http://wiki.github.com/haste/oUF/element---power-bar
-## "PvP icon":http://wiki.github.com/haste/oUF/element---pvp-icon
-## "Quest icon":http://wiki.github.com/haste/oUF/element---quest-icon
-## "Range fader":http://wiki.github.com/haste/oUF/element---range-fader
-## "Ready check icon":http://wiki.github.com/haste/oUF/element---ready-check-icon
-## "Resting icon":http://wiki.github.com/haste/oUF/element---resting-icon
-## "Raid icons":http://wiki.github.com/haste/oUF/element---raid-icon
+## "Power Bar":http://wiki.github.com/haste/oUF/element---power-bar
+## "PvP Icon":http://wiki.github.com/haste/oUF/element---pvp-icon
+## "Quest Icon":http://wiki.github.com/haste/oUF/element---quest-icon
+## "Raid Icons":http://wiki.github.com/haste/oUF/element---raid-icon
+## Raid Role
+## "Range Fader":http://wiki.github.com/haste/oUF/element---range-fader
+## "Ready Check Icon":http://wiki.github.com/haste/oUF/element---ready-check-icon
+## "Resting Icon":http://wiki.github.com/haste/oUF/element---resting-icon
 ## "Runes bar":http://wiki.github.com/haste/oUF/element---runes-bar
-## "Soul Shards":http://wiki.github.com/haste/oUF/element---soul-shards
+## Stagger
 ## "Threat icon":http://wiki.github.com/haste/oUF/element---threat-icon
-## "Vehicle swapper":http://wiki.github.com/haste/oUF/element---vehicle-switch
+## Totems

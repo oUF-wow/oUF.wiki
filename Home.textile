@@ -45,4 +45,4 @@ h2. API Documentation and Reference
 ## "Runes bar":http://wiki.github.com/haste/oUF/element---runes-bar
 ## Stagger
 ## "Threat icon":http://wiki.github.com/haste/oUF/element---threat-icon
-## "Totems":http://wiki.github.com/haste/oUF/oUF/Element---Totems
+## "Totems":http://wiki.github.com/haste/oUF/Element---Totems

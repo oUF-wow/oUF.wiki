@@ -23,7 +23,7 @@ h2. Optional sub-elements
 
 h3. bg
 
-Apply the same colors to @self.Health.bg@ as the health status bar. The health element expects this to be an texture, but any object with @:SetVertexColor()@ will work.
+Apply the same colors to @self.Health.bg@ as the health status bar. The health element expects this to be a texture, but any object with @:SetVertexColor()@ will work.
 
 h4. Options
 

@@ -1,4 +1,4 @@
-# Documentation Guidelines:
+# WIP
 
 ### General
   - Multi-line comments are reserved for documentation targeted at layout creators.

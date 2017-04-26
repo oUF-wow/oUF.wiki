@@ -1,3 +1,3 @@
 ## Documentation:
 
-[Guidelines for Layout-oriented Documentation (WIP)](../Guidelines-for-Layout-oriented-Documentation)
+[Guidelines for Layout-oriented Documentation (WIP)](Guidelines-for-Layout-oriented-Documentation)

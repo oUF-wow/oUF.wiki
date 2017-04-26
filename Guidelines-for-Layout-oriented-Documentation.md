@@ -40,9 +40,8 @@
   - Left-align the names.
 
 ### The Widget Section
-  - Contains only one name-description pair.  
-    - name - the table key that oUF expects to find on the unit frame in order to register the element.
-    - description - should specify the expected widget (or Lua) type of the table key value and what it is supposed to represent or hold. Given that all WoW widget types are Lua tables, either the widgets that form the array part of this table or the table itself are considered the main widgets. I.e. for the Runes element, oUF expects an array named `Runes` holding `StatusBar`s, where those are then considered the main widgets. For the Power element, oUF expects a `StatusBar` widget named `Power`, where it itself becomes the main widget.
+  - name - the table key that oUF expects to find on the unit frame in order to register the element.
+  - description - should specify the expected widget (or Lua) type of the table key value and what it is supposed to represent or hold. Given that all WoW widget types are Lua tables, either the widgets that form the array part of this table or the table itself are considered the main widgets. I.e. for the Runes element, oUF expects an array named `Runes` holding `StatusBar`s, where those are then considered the main widgets. For the Power element, oUF expects a `StatusBar` widget named `Power`, where it itself becomes the main widget.
 
 ### Sub-Widget Section
   - name - a sub-key of (one of) the main widget(s). Should start with a `.`.

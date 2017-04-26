@@ -9,8 +9,8 @@
   - Comment blocks should not expand beyond the 120th column.
 
 ### Types
-  - Provide types as inline code where applicable. Except at the end of descriptions. See below.
-  - WoW types in PascalCase, Lua types in small.
+  - Provide types as inline code where they need to be highlighted: `StatusBar`
+  - WoW types in PascalCase, Lua types in lowercase.
 
 ### Documentation Header
   - The documentation header is at the top of the file.

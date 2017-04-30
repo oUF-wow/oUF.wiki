@@ -15,7 +15,7 @@
 ### Documentation Header
   - The documentation header is at the top of the file.
   - Start the header with a title in the following format: `# Element: Name of the Element`.
-  - Provide a short description of the what the element does, separated from the title with an empty line.
+  - Provide a short description of what the element does, separated from the title with an empty line.
 
 ### Header Sections
   - The documentation header consists of several sections.
@@ -72,8 +72,8 @@
   - The following does not apply to documenting internal functions.
   - Document functions at their first occurrence in the code (counted from the top of the containing file). 
   - Start with the type of the function followed by a colon and a space. Currently `Callback: ` or `Override: `.
-  - Use colon notation like `element:FunctionName(arg1, arg2, ...)`.
-  - Use the function name that will be used by the layout: `element:Override()` instead of `element:Update()`
+  - Use colon notation like `element:FunctionName(arg1, arg2, ...)` or dot notation to stress on different self `element.FunctionName(self, arg1, arg2)`
+  - Use the function name that will be used by the layout: `element.Override()` instead of `element.Update()`
   - Provide a short description of what the function does on a new line after the function name.
   - Separate the function description and the argument list with an empty line.
 
@@ -86,4 +86,8 @@
   - Left-align argument names.
   - Append the argument type in round brackets to the end of the argument description: `(number)`
   - Append a question mark to the type if the argument value might be nil: `(number?)`
-  - Provide value range in sqare (for inclusive) or round (for non-inclusive) brackets after the type if applicable: `(number)(0-1]`
+  - Provide value range in square (for inclusive) or round (for non-inclusive) brackets after the type if applicable: `(number)(0-1]`
+
+### Function Return Values
+  - introduce a separate unsorted list for return values by using `## Returns` followed by an empty line
+  - the rules for function arguments apply here

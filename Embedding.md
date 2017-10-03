@@ -1,6 +1,6 @@
 If you want to release your layout with oUF embedded, you might think that just plopping oUF into the directory structure would do it.  
 In a sense, yes it would, but you'd have to manually update and make sure it's the latest for every release.  
-Embedding it correctly doesn't take much effort to do correctly, and is especially rewarding when doing automated releases.
+Embedding it correctly doesn't take much effort to do, and is especially rewarding when doing automated releases.
 
 ### TOC file
 
@@ -62,5 +62,5 @@ If you intend to develop without having oUF embedded, you can keep oUF unembedde
 #@end-do-not-package@
 ```
 
-This will load oUF from an adjacent directory, but not package the line in releases (see Packagers).  
-This is an advanced feature, don't use this unless you know what this is doing.
+This will load oUF from an adjacent directory, but not package the line in releases (see [Packagers](#Packagers)).  
+This is an advanced feature, don't use it unless you know what you are doing.

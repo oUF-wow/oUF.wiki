@@ -62,5 +62,5 @@ If you intend to develop without having oUF embedded, you can keep oUF unembedde
 #@end-do-not-package@
 ```
 
-This will load oUF from an adjacent directory, but not package the line in releases (see [Packagers](#Packagers)).  
+This will load oUF from an adjacent directory, but not package the line in releases (see [Packagers](#packagers)).  
 This is an advanced feature, don't use it unless you know what you are doing.

@@ -1,4 +1,4 @@
-# Styleguide (WIP)
+# oUF Code Styleguide
 - Readability above all
 	- Use whitespace generously
 	- Descriptive variable and function names
